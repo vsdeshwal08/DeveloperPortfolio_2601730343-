@@ -1,0 +1,77 @@
+=== 1. ls -la ~ ===
+total 11931
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Dec  3 15:27 .
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  5 11:42 ..
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 27 00:57 .aws
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 27 00:57 .azure
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 26 15:28 .bun
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 26 18:01 .cache
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Dec  1 11:16 .claude
+-rw-r--r-- 1 AzureAD+LokeshDeshwal 4096  174532 Dec  1 12:37 .claude.json
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  6 12:43 .config
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 25 14:56 .copilot
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 16 16:05 .cursor
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 29 11:56 .docker
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 21 22:18 .gemini
+-rw-r--r-- 1 AzureAD+LokeshDeshwal 4096     337 Dec  1 13:26 .gitconfig
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 19 21:58 .idlerc
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 20 13:42 .kube
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  6 11:55 .local
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 22 20:18 .minikube
+-rw-r--r-- 1 AzureAD+LokeshDeshwal 4096      40 Nov 26 15:20 .npmrc
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 26 08:31 .ollama
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 28 16:19 .omo
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 20 14:08 .ssh
+-rw-r--r-- 1 AzureAD+LokeshDeshwal 4096     991 Nov 19 18:33 .viminfo
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 25 15:03 .vscode
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 25 14:56 .vscode-shared
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  5 11:42 AppData
+lrwxrwxrwx 1 AzureAD+LokeshDeshwal 4096      38 Nov  5 11:42 Application Data -> /c/Users/LokeshDeshwal/AppData/Roaming
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  5 11:43 Contacts
+lrwxrwxrwx 1 AzureAD+LokeshDeshwal 4096      66 Nov  5 11:42 Cookies -> /c/Users/LokeshDeshwal/AppData/Local/Microsoft/Windows/INetCookies
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Dec  3 23:43 Desktop
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 17 13:20 Documents
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Dec  3 11:29 Downloads
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  5 11:43 Favorites
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Dec  3 15:27 IntelGraphicsProfiles
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  5 11:43 Links
+lrwxrwxrwx 1 AzureAD+LokeshDeshwal 4096      36 Nov  5 11:42 Local Settings -> /c/Users/LokeshDeshwal/AppData/Local
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  5 11:43 Music
+lrwxrwxrwx 1 AzureAD+LokeshDeshwal 4096      32 Nov  5 11:42 My Documents -> /c/Users/LokeshDeshwal/Documents
+-rw-r--r-- 1 AzureAD+LokeshDeshwal 4096 9175040 Dec  3 15:23 NTUSER.DAT
+-rw-r--r-- 1 AzureAD+LokeshDeshwal 4096   65536 Nov  5 17:40 NTUSER.DAT{a7e2ede2-8001-11f1-90aa-89e215d151f1}.TM.blf
+-rw-r--r-- 1 AzureAD+LokeshDeshwal 4096  524288 Nov  5 11:42 NTUSER.DAT{a7e2ede2-8001-11f1-90aa-89e215d151f1}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 AzureAD+LokeshDeshwal 4096  524288 Nov  5 11:42 NTUSER.DAT{a7e2ede2-8001-11f1-90aa-89e215d151f1}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 AzureAD+LokeshDeshwal 4096      74 Nov  5 11:42 NetHood -> /c/Users/LokeshDeshwal/AppData/Roaming/Microsoft/Windows/Network Shortcuts
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  9  2022 OneDrive
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Dec  1 21:14 Pictures
+lrwxrwxrwx 1 AzureAD+LokeshDeshwal 4096      74 Nov  5 11:42 PrintHood -> /c/Users/LokeshDeshwal/AppData/Roaming/Microsoft/Windows/Printer Shortcuts
+lrwxrwxrwx 1 AzureAD+LokeshDeshwal 4096      63 Nov  5 11:42 Recent -> /c/Users/LokeshDeshwal/AppData/Roaming/Microsoft/Windows/Recent
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  5 11:43 Saved Games
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Dec  3 15:27 ScStore
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  5 11:50 Searches
+lrwxrwxrwx 1 AzureAD+LokeshDeshwal 4096      63 Nov  5 11:42 SendTo -> /c/Users/LokeshDeshwal/AppData/Roaming/Microsoft/Windows/SendTo
+lrwxrwxrwx 1 AzureAD+LokeshDeshwal 4096      67 Nov  5 11:42 Start Menu -> /c/Users/LokeshDeshwal/AppData/Roaming/Microsoft/Windows/Start Menu
+lrwxrwxrwx 1 AzureAD+LokeshDeshwal 4096      66 Nov  5 11:42 Templates -> /c/Users/LokeshDeshwal/AppData/Roaming/Microsoft/Windows/Templates
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov  6 11:25 Videos
+-rw-r--r-- 1 AzureAD+LokeshDeshwal 4096 1048576 Nov  5 11:42 ntuser.dat.LOG1
+-rw-r--r-- 1 AzureAD+LokeshDeshwal 4096  524288 Nov  5 11:42 ntuser.dat.LOG2
+-rw-r--r-- 1 AzureAD+LokeshDeshwal 4096      20 Nov  5 11:42 ntuser.ini
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Nov 16 13:19 pyfiglet
+drwxr-xr-x 1 AzureAD+LokeshDeshwal 4096       0 Dec  1 00:21 teresa
+
+=== 2. ps aux | head -10 ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1014    1012    1012      33116  ?           4096 23:47:52 /usr/bin/ps
+     1012       1    1012      30616  ?           4096 23:47:52 /usr/bin/bash
+
+=== 3. df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  476G  228G  249G  48% /
+
+=== 4. free -h (or /proc/meminfo) ===
+MemTotal:       33276340 kB
+MemFree:        17727656 kB
+HighTotal:             0 kB
+HighFree:              0 kB
+LowTotal:       33276340 kB
