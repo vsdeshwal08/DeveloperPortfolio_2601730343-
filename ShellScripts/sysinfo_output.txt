@@ -1,0 +1,23 @@
+============================================================
+System Information Report
+Name: Visvender Singh Deshwal | Roll No: 2601730343 | Date: 2026-12-03 23:58:51 IST
+============================================================
+
+--- CPU Information ---
+CPU Model : 11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+CPU Cores : 8
+
+--- Memory Usage ---
+Total RAM : 31.73 GiB
+Used RAM  : 15.26 GiB
+Avail RAM : 16.47 GiB
+
+--- Top 3 Processes by CPU Usage ---
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1964    1958    1955      29576  ?           4096 23:58:51 /usr/bin/ps
+     1955       1    1955      33360  ?           4096 23:58:51 /usr/bin/bash
+     1958    1955    1955      27724  ?           4096 23:58:51 /usr/bin/bash
+
+============================================================
+Report generated successfully.
+============================================================
